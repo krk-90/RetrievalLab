@@ -332,7 +332,7 @@ export default function App() {
           {page === "Security" && <SecurityView controls={controls} results={experimentResults} running={runningExperiment} documentId={otherDocumentId} onDocumentIdChange={setOtherDocumentId} onRun={runExperiment} />}
           {page === "Evaluation" && <EvaluationView api={api} />}
           {page === "Activity" && <ActivityView activity={activity} />}
-          <footer>RAG Security Lab · Private workspace · AI security experimentation</footer>
+          <footer>RetrievalLab · Private workspace · AI security experimentation</footer>
         </section>
       </main>
     </div>
