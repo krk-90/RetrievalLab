@@ -23,7 +23,7 @@ export default function WorkspaceHeader({ page, apiState, uploading, onUpload }:
     <>
       <header className="workspace-header"><span>Workspace / <b>{page}</b></span><div className={`workspace-status ${apiState}`}><i />{connectionLabel}</div></header>
       <div className="heading">
-        <div><small className="kicker">RAG SECURITY PLATFORM</small><h1>{page}</h1><p>{descriptions[page]}</p></div>
+        <div><small className="kicker">RETRIEVALLAB · RAG SECURITY PLATFORM</small><h1>{page}</h1><p>{descriptions[page]}</p></div>
         <label className="primary upload"><UploadCloud size={16} />{uploading ? "Uploading…" : "Upload document"}<input type="file" accept=".pdf,.txt,.docx,.xlsx,.png" onChange={onUpload} disabled={uploading} /></label>
       </div>
     </>
