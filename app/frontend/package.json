@@ -1,5 +1,5 @@
 {
-  "name": "rag-security-lab-frontend",
+  "name": "retrievallab-frontend",
   "private": true,
   "version": "0.1.0",
   "type": "module",
