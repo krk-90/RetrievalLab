@@ -16,7 +16,7 @@ type WorkspaceSidebarProps = {
 export default function WorkspaceSidebar({ items, page, email, controlCount, onNavigate, onSignOut }: WorkspaceSidebarProps) {
   return (
     <aside className="sidebar" aria-label="Workspace navigation">
-      <div className="brand"><div className="logo"><ShieldCheck /></div><div><b>RAG Security Lab</b><small>SECURITY WORKBENCH</small></div></div>
+      <div className="brand"><div className="logo"><ShieldCheck /></div><div><b>RetrievalLab</b><small>RAG SECURITY WORKBENCH</small></div></div>
       <small className="kicker">WORKSPACE</small>
       {items.map(({ name, icon: Icon }) => (
         <button key={name} className={`nav ${page === name ? "selected" : ""}`} onClick={() => onNavigate(name)} aria-current={page === name ? "page" : undefined}>
