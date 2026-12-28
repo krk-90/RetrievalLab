@@ -1,6 +1,6 @@
-# RAG Security Lab
+# RetrievalLab — RAG Security Research Lab
 
-A full-stack RAG application for exploring document retrieval, prompt injection, access isolation, and operational security. The React frontend provides authenticated document management, saved RAG chat, security status, activity history, and runnable security probes. FastAPI handles authentication, ingestion, retrieval, chat, and the security experiment endpoint.
+RetrievalLab is a full-stack RAG security research workspace for exploring document retrieval, prompt injection, access isolation, and operational security. The React frontend provides authenticated document management, saved RAG chat, security status, activity history, and runnable security probes. FastAPI handles authentication, ingestion, retrieval, chat, and the security experiment endpoint.
 
 ## What’s included
 
