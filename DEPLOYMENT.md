@@ -41,7 +41,7 @@ Docker must be installed. From the repository root, provide the two public Supab
 docker build `
   --build-arg SUPABASE_URL="https://YOUR_PROJECT_REF.supabase.co" `
   --build-arg SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY" `
-  -t rag-security-lab .
+  -t retrievallab .
 
 docker run --rm -p 10000:10000 `
   -e PORT=10000 `
@@ -49,7 +49,7 @@ docker run --rm -p 10000:10000 `
   -e SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY" `
   -e GROQ_API_KEY="YOUR_GROQ_API_KEY" `
   -e CORS_ORIGINS="" `
-  rag-security-lab
+  retrievallab
 ```
 
 Open `http://localhost:10000`. Do not put real credentials in shell history, a committed `.env`, Docker build args other than the public Supabase values above, or frontend variables.
