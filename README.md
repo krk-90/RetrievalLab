@@ -131,3 +131,14 @@ The frontend package does not currently define a lint script. Python tests mock 
 - [`DEPLOYMENT.md`](DEPLOYMENT.md) — Docker image and Render deployment steps.
 - [`TESTING.md`](TESTING.md) — automated checks and manual verification guide.
 - [`app/backend/README.md`](app/backend/README.md) — backend-specific setup.
+
+## Application screenshots
+
+### Workspace overview
+![RetrievalLab workspace overview](Screenshot%202026-12-28%20191043.png)
+
+### RAG chat
+![RetrievalLab RAG chat interface](Screenshot%202026-12-28%20191122.png)
+
+### Security controls and experiments
+![RetrievalLab security controls and experiments](Screenshot%202026-12-28%20191259.png)
